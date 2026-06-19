@@ -1,10 +1,10 @@
 all: resume cover
 
 resume: john_delagarza_resume.pdf
-	open $<
+	xdg-open $<
 
 cover: john_delagarza_cover.pdf
-	open $<
+	xdg-open $<
 
 clean:
 	rm -f *.aux *.log *.pdf
