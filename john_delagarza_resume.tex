@@ -23,10 +23,12 @@ Systems engineer who enjoys programming, discovery, and problem-solving. I’ve 
 
   {\large \bf Cloudflare, remote, Systems Engineer \hfill 6/2024 to 5/2026}
   \begin{itemize}
+    \item
+    Wrote Rust code in a fleet-wide server agent to read hardware data
+    from devices and publish it to Kafka.
   \item
-    Designed and built an event-driven reconciliation system in which
-    device agents published hardware state to a message bus. The service
-    compared that state with NetBox, automatically applied safe updates,
+    Designed and built a service that consumed server hardware data from
+    Kafka, compared it with NetBox, automatically applied safe updates,
     and notified operators when manual review was required.
   \item
     Owned the asset-ingestion system that transformed vendor API data into
